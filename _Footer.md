@@ -1,6 +1,3 @@
-## Contributing
-Your contributions are always welcome! Please take a look at the [contribution](https://github.com/lk-geimfari/expynent/blob/master/CONTRIBUTING.md) guidelines first.
-
 ## Attention
 This is an **experimental** project and it's mean that we do not guarantee stability.
 
