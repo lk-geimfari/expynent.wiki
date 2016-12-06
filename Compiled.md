@@ -1,7 +1,6 @@
-Here you can read how to use compiled patterns form `expynent`
+How to use compiled patterns form `expynent`?
 
-
-Below you can see examples, that illustrate a basic of expynent.
+Examples that illustrate a basic of expynent.
 
 ```python
 >>> import expynent
