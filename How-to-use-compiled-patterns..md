@@ -23,6 +23,8 @@ Valid
 
 ```
 
+---
+
 ```python
 >>> import expynent
 >>> from expynent.compiled import *
