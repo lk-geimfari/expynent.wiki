@@ -7,9 +7,9 @@
 </a>
 </p>
 
+**expynent** is a tiny library that provides regular expression patterns. This can be useful if you don't want to write regular expression manually. Also you can use this library as fixture for testing framework like a py.test.
 
 
-**expynent** is a tiny library that provides RegEx patterns. This can be useful if you don't want to write regular expression manually.
 
 
 
@@ -27,27 +27,8 @@ or
 
 
 ## Usage
-Just import the pattern that you want:
-```python
-import re
-import expynent.patterns as expas
+Expynent provides two types of regular expression:
+1. Compiled
+2. Patterns
 
-if re.match(expas.ZIP_CODE['RU'], '43134'):
-    print('match')
-else:
-    print('not match')
-    
-# Output: 'not match'
-
-```
-also you can use compiled patterns:
-```python
-from expynent.compiled import username
-
-u = input('Enter username: ')
-
-if username.match(u):
-    print('valid')
-else:
-    print('invalid')
-```
+Let's take a look at each of them, to understand what and when to use.
