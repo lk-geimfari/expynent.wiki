@@ -1,5 +1,3 @@
-How to use compiled patterns form `expynent`?
-
 Examples that illustrate a basic of expynent.
 
 ```python
