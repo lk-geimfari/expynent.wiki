@@ -27,8 +27,10 @@ or
 
 
 ## Usage
-Expynent provides two types of regular expression:
+The first thing you need to know is the list of supported patterns that is [here](https://github.com/lk-geimfari/expynent/wiki/Supported-patterns).
+
+After you have seen the list of supported patterns, you need to know that, `expynent` provides two types of regular expression:
 1. Compiled
 2. Patterns
 
-Let's take a look at each of them, to understand what and when to use.
+Just look at '[How to use compiled patterns](https://github.com/lk-geimfari/expynent/wiki/How-to-use-compiled-patterns.)' and '[How to use patterns](https://github.com/lk-geimfari/expynent/wiki/How-to-use-patterns)'.
